@@ -2,7 +2,7 @@
 
 We help you turn your vibe-coded MVP into a reliable product that won’t collapse as you grow.
 
-[book a free call](https://calendar.app.google/G2Yj1cujj1JAJx6N9)
+[book a free call](https://floor0.dev/#book-a-call)
 
 ## Is This You?
 
@@ -38,7 +38,7 @@ ordinary defects:
 4. **Feedback from production**: if customers notice bugs before you do, the system probably lacks good observability. You need enough logs, metrics, and alerts to understand what broke, where, and why.
 
 Do these problems sound familiar?\
-[Let's talk!](https://calendar.app.google/G2Yj1cujj1JAJx6N9)
+[Let's talk!](https://floor0.dev/#book-a-call)
 
 ## Working With Us
 
@@ -52,7 +52,7 @@ simple:
 5. If you decide to continue working with us, **we roll up our sleeves and start working**. Else, the initial plan from the audit is an excellent starting point for one of your engineers or a coding agent.
 
 Ready to get started?\
-[Book your free call!](https://calendar.app.google/G2Yj1cujj1JAJx6N9)
+[Book your free call!](https://floor0.dev/#book-a-call)
 
 ## Who We Are
 
@@ -69,4 +69,4 @@ Some of the companies we've worked for:
 {/* <Testimonials /> */}
 
 Want to work with us too?\
-[Let's get started!](https://calendar.app.google/G2Yj1cujj1JAJx6N9)
+[Let's get started!](https://floor0.dev/#book-a-call)
