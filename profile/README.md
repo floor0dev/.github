@@ -29,8 +29,8 @@ without slowdowns or collapses.
 unavoidable when building a large and complex product that solves real problems.
 
 In our experience, however, fragile software usually breaks around the same few
-load-bearing points. Strengthen those, and the codebase becomes much more
-resilient to ordinary defects:
+weak spots. Strengthen those, and the codebase becomes much more resilient to
+ordinary defects:
 
 1. **The product model**: if every new feature feels harder than it should, the product's core concepts are probably unclear in the code. A strong model makes new features feel like natural extensions, not ill-fitting patches. (Note: coding agents most often neglect this aspect.)
 2. **The architecture**: if fixing one bug creates three new ones, the software is probably too tangled. Good architecture puts clear boundaries between parts of the system, so changes stay closer to where they belong.
@@ -48,7 +48,7 @@ simple:
 1. You book a **free introductory call**, where you tell us about your company, your product, and the technical risks you’re worried about.
 2. We send you a fixed-price proposal for an **initial audit** of your codebase, priced **between $1,500 and $6,000**, depending on the complexity of your product.
 3. We **review your codebase** from different angles: architecture, security, operational cost, etc. We **find all the creaks**, big and small, and **lay out an initial plan** to address them. (See example report.)
-4. Together with you, we go over the findings, and we give you a follow-up offer to fix what needs fixing. Development work is priced at **$1,200/day**, with discounts for long-term commitments.
+4. Together with you, we go over the findings, and we give you a follow-up offer to fix what needs fixing. Development work is priced at **$1,200/day per person**, with discounts for long-term commitments.
 5. If you decide to continue working with us, **we roll up our sleeves and start working**. Else, the initial plan from the audit is an excellent starting point for one of your engineers or a coding agent.
 
 Ready to get started?\
