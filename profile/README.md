@@ -30,8 +30,7 @@ Two senior software engineers helping teams design, build, and maintain software
   href="https://cyrano.help/"
   linkLabel="cyrano.help"
 >
-  An AI-powered on-screen guide that helps your parents solve computer problems
-  on their own.
+  An AI guide that helps your parents fix computer problems.
 </Product>
 
 <Product
