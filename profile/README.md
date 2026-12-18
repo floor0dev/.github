@@ -8,16 +8,14 @@ Two senior software engineers helping teams design, build, and maintain software
 
 <BentoTile id="process" title="How we work" size="wide">
 
-1. **Intro call.** A free 30-minute call to talk through what you're working on
-   and see if we're a good fit.
-2. **Proposal.** We agree on a day rate or a fixed-price scope before any work
-   starts.
+1. **Intro call.** A free 30-minute call to see if we're a fit.
+2. **Proposal.** We agree on a day rate or a fixed-price scope.
 3. **We start making it.** Simple as that.
 
 </BentoTile>
 
 <PriceTile label="Day rate / engineer" price="$1,200" ctaLabel="Book a call">
-  Fixed-price scopes are also available.
+  Or fixed-price scopes
 </PriceTile>
 
 <BentoTile id="tools" title="Some of our products" size="full">
